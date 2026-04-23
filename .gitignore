@@ -1,0 +1,31 @@
+# pnpm
+pnpm-lock.yaml
+
+# node_modules
+node_modules/
+
+# build outputs
+dist/
+.next/
+output/
+
+# IDE
+.vscode/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.local
+.env.*.local
+
+# cache
+.cache/
+.turbo/

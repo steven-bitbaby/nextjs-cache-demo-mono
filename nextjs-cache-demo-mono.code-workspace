@@ -1,0 +1,27 @@
+{
+  "folders": [
+    {
+      "name": "root",
+      "path": "."
+    },
+    {
+      "name": "server (NestJS)",
+      "path": "apps/server"
+    },
+    {
+      "name": "admin (Vite + React)",
+      "path": "apps/admin"
+    },
+    {
+      "name": "website (Next.js 15)",
+      "path": "apps/website"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.next": true,
+      "**/dist": true
+    }
+  }
+}
